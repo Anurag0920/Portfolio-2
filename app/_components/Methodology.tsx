@@ -80,7 +80,8 @@ const Methodology = () => {
         { scope: containerRef },
     );
 
-    const renderIcon = (iconName: string, isActive: boolean) => {
+    const renderIcon = (iconName: string, _isActive: boolean) => {
+        void _isActive;
         const iconProps = { className: 'size-4' };
         switch (iconName) {
             case 'Figma':
