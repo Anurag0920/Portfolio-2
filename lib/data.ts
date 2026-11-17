@@ -1,0 +1,501 @@
+import { IProject } from '@/types';
+
+export const GENERAL_INFO = {
+    email: 'bstup70@gmail.com',
+
+    emailSubject: 'Project Collaboration Inquiry',
+    emailBody:
+        'Hi Anurag, I saw your creative developer portfolio and would love to collaborate on a digital experience project.',
+
+    oldPortfolio: 'https://portfolio9anurag.netlify.app/',
+    upworkProfile: 'https://www.linkedin.com/in/anurag-chaudhary-0920dec',
+    location: 'Lucknow, Uttar Pradesh, India',
+};
+
+export const SOCIAL_LINKS = [
+    {
+        name: 'GitHub',
+        url: 'https://github.com/Anurag0920',
+        id: 'github',
+    },
+    {
+        name: 'LinkedIn',
+        url: 'https://www.linkedin.com/in/anurag-chaudhary-0920dec',
+        id: 'linkedin',
+    },
+    {
+        name: 'Pinterest',
+        url: 'https://pin.it/1CCg9FQJa',
+        id: 'pinterest',
+    },
+    {
+        name: 'Instagram',
+        url: 'https://www.instagram.com/_rahul09_20?rpxt=MWx4aTkwcGo3YnAwZg==',
+        id: 'instagram',
+    },
+];
+
+export const MY_STACK = {
+    frontend_development: [
+        {
+            name: 'HTML5',
+            icon: '/logo/html.svg',
+        },
+        {
+            name: 'CSS3',
+            icon: '/logo/css.svg',
+        },
+        {
+            name: 'JavaScript',
+            icon: '/logo/js.png',
+        },
+        {
+            name: 'TypeScript',
+            icon: '/logo/ts.png',
+            breakAfter: true,
+        },
+        {
+            name: 'React',
+            icon: '/logo/react.png',
+        },
+        {
+            name: 'Next.js',
+            icon: '/logo/next.png',
+        },
+        {
+            name: 'Tailwind CSS',
+            icon: '/logo/tailwind.png',
+        },
+        {
+            name: 'UI Development',
+            icon: '/logo/ui-development.svg',
+            breakAfter: true,
+        },
+        {
+            name: 'Responsive Web Design',
+            icon: '/logo/responsive.svg',
+        },
+        {
+            name: 'Cross Browser Compatibility',
+            icon: '/logo/cross-browser.svg',
+        },
+    ],
+    web_development: [
+        {
+            name: 'Responsive Design',
+            icon: '/logo/responsive.svg',
+        },
+        {
+            name: 'SEO Optimization',
+            icon: '/logo/seo.svg',
+            breakAfter: true,
+        },
+        {
+            name: 'Performance Optimization',
+            icon: '/logo/performance.svg',
+        },
+        {
+            name: 'Motion Design',
+            icon: '/logo/framer-motion.png',
+        },
+    ],
+    design: [
+        {
+            name: 'Figma',
+            icon: '/logo/figma.svg',
+        },
+        {
+            name: 'Canva',
+            icon: '/logo/canva.svg',
+        },
+        {
+            name: 'Adobe Express',
+            icon: '/logo/adobe.svg',
+        },
+    ],
+    developer_tools: [
+        {
+            name: 'VS Code',
+            icon: '/logo/vscode.svg',
+        },
+        {
+            name: 'Git',
+            icon: '/logo/git.png',
+        },
+        {
+            name: 'GitHub',
+            icon: '/logo/github.svg',
+        },
+        {
+            name: 'Chrome DevTools',
+            icon: '/logo/chrome.svg',
+        },
+    ],
+    ai_tools: [
+        {
+            name: 'ChatGPT',
+            icon: '/logo/chatgpt.svg',
+        },
+        {
+            name: 'Gemini',
+            icon: '/logo/gemini.svg',
+        },
+        {
+            name: 'Google AI Studio',
+            icon: '/logo/gemini.svg',
+        },
+    ],
+    deployment: [
+        {
+            name: 'Vercel',
+            icon: '/logo/vercel.svg',
+        },
+        {
+            name: 'Netlify',
+            icon: '/logo/netlify.svg',
+        },
+        {
+            name: 'Render',
+            icon: '/logo/render.svg',
+        },
+        {
+            name: 'GitHub Pages',
+            icon: '/logo/github.svg',
+        },
+    ],
+};
+
+export const PROJECTS: IProject[] = [
+    {
+        title: 'Maison Dorée — Artisan Café',
+        slug: 'maison-doree',
+        liveUrl: 'https://masondoree.netlify.app',
+        sourceCode: 'https://github.com/Anurag0920/Maison-Dor-e',
+        year: 2026,
+        description: `
+      An immersive, editorial web application celebrating slow-fermented French viennoiserie, fine pâtisserie, and single-estate specialty coffee. It features a dynamic seasonal atmosphere engine, 3D interactive hero states, and an automated dawn-to-dusk baking timetable scheduler. <br/> <br/>
+      
+      Key Features:<br/>
+      <ul>
+        <li>🥐 Dynamic Atmosphere Engine: Real-time ambiance transitions reflecting daylight and bakery pacing</li>
+        <li>☕ Interactive 3D Hero: Engaging Three.js hero states highlighting artisanal coffee and pastries</li>
+        <li>🥖 Automated Baking Timetable: Live dawn-to-dusk schedule keeping patrons updated with warm batch releases</li>
+        <li>📱 Editorial Responsive Experience: High visual fidelity, custom motion, and fluid typography across all viewports</li>
+      </ul><br/>
+      
+      Technical Highlights:
+      <ul>
+        <li>Engineered with React 19, TypeScript, and modern Tailwind CSS</li>
+        <li>Integrated Three.js and custom Motion animations for high-performance visual states</li>
+        <li>Configured accessible, semantic component structures and responsive layouts</li>
+      </ul>
+      `,
+        role: `
+      Frontend Developer & UI/UX Designer <br/>
+      Designed and developed the entire web application:
+      <ul>
+        <li>🎨 UI/UX & Visual Design: Crafted editorial layouts, palette mapping, and high-fidelity typography</li>
+        <li>⚡ Frontend Architecture: Built with React 19, TypeScript, and Tailwind CSS</li>
+        <li>✨ 3D & Motion: Implemented interactive Three.js canvas states and fluid Framer Motion transitions</li>
+        <li>🚀 Performance & Deployment: Optimized asset delivery and deployed to Netlify with zero hydration errors</li>
+      </ul>
+      `,
+        techStack: [
+            'React 19',
+            'TypeScript',
+            'Tailwind CSS v4',
+            'Three.js',
+            'Motion',
+            'React Router',
+        ],
+        thumbnail: '/projects/thumbnail/maison-doree.jpg',
+        longThumbnail: '/projects/long/maison-doree.jpg',
+        images: [
+            '/projects/images/maison-doree-1.jpg',
+            '/projects/images/maison-doree-2.jpg',
+            '/projects/images/maison-doree-3.jpg',
+        ],
+    },
+    {
+        title: 'Electro EV',
+        slug: 'electro-ev',
+        liveUrl: 'https://electroev.co.uk/',
+        year: 2025,
+        description: `
+      A complete agency portfolio platform built for Electro EV to showcase their services, blog content, and product offerings. <br/> <br/>
+      
+      Key Features:<br/>
+      <ul>
+        <li>🛠️ Service Display System: Interactive service showcase with synchronized sliders</li>
+        <li>✍️ Blog Management: SEO-friendly blog with categorization and search</li>
+        <li>🛒 Product Catalog: Organized product display with filtering capabilities</li>
+        <li>📱 Fully Responsive: Optimized for all device sizes</li>
+        <li>⚡ Fast Performance: Optimized Next.js frontend with ISR (Incremental Static Regeneration)</li>
+      </ul><br/>
+      
+      Technical Highlights:
+      <ul>
+        <li>Implemented complex slider synchronization logic using Swiper.js</li>
+        <li>Customized Payload CMS admin panel for intuitive content management</li>
+        <li>Developed reusable UI components with shadcn for design consistency</li>
+        <li>Configured efficient data fetching strategies in Next.js</li>
+      </ul>
+      `,
+        role: `
+      Full-Stack Developer <br/>
+      Owned the entire development lifecycle:
+      <ul>
+        <li>✅ Backend: Configured Payload CMS with custom collections for services, blogs, and products</li>
+        <li>🎨 Frontend: Built all UI components using Tailwind CSS and shadcn</li>
+        <li>🔄 State Management: Implemented client-side data fetching and caching</li>
+        <li>🖥️ CMS Customization: Created admin interfaces for content editors</li>
+        <li>🚀 Deployment: Set up CI/CD pipeline for Vercel hosting</li>
+        <li>🧩 Third-Party Integration: Added Swiper.js for interactive sliders</li>
+      </ul>
+      `,
+        techStack: [
+            'Next.js',
+            'Payload CMS',
+            'Tailwind CSS',
+            'shadcn',
+            'Swiper.js',
+            'React Hook Form',
+            'Vercel',
+        ],
+        thumbnail: '/projects/thumbnail/mti-electronics.webp',
+        longThumbnail: '/projects/long/mti-electronics.webp',
+        images: [
+            '/projects/images/mti-electronics-1.webp',
+            '/projects/images/mti-electronics-2.webp',
+        ],
+    },
+    {
+        title: 'Basha Bazar',
+        year: 2026,
+        description: `<p>Most to-lets in Bangladesh are a paper sign on a gate, never a listing. You find them by walking. Basha Bazar records that walk, pins every to-let you pass, and turns those pins into a map the city builds together.</p>
+
+<p>Solo build. App, backend, landing site, release pipeline.</p>
+
+<h3>Features</h3>
+<ul>
+  <li>Records your walking trail in the background, screen off.</li>
+  <li>Pin a to-let with photos, rent, rooms, washrooms, floor, contact and notes.</li>
+  <li>AI reads the phone number off a photo of the sign.</li>
+  <li>Tap the number to call the landlord.</li>
+  <li>One place, many contributors. Everyone adds their own block.</li>
+  <li>Browse nearby to-lets in a photo grid, filtered by rent and rooms.</li>
+  <li>Works offline. Pins sync when the network returns.</li>
+  <li>Report bad listings. Two reports hide a place.</li>
+</ul>
+
+<h3>Technical</h3>
+<ul>
+  <li>React Native and Expo 57, dev build, TypeScript.</li>
+  <li>Background GPS via expo-location and an Android foreground service.</li>
+  <li>Supabase with Postgres, PostGIS viewport queries and row level security.</li>
+  <li>Google sign-in behind a login wall, native ID token into a Supabase session.</li>
+  <li>Gemini vision in an Edge Function, so no API key ships in the binary.</li>
+  <li>Offline outbox in SQLite with idempotent upserts, so retries never duplicate.</li>
+  <li>PostHog analytics and session replay, masked so no rent, contact or location leaks.</li>
+  <li>Tag-driven CI builds a signed AAB straight to the Play internal track.</li>
+  <li>Landing site in Next.js 16 and Tailwind v4, Bangla-first with English at /en.</li>
+</ul>`,
+        role: 'Solo developer — product, design, mobile app, backend, landing site, release pipeline and growth',
+        techStack: [
+            'React Native',
+            'Expo 57',
+            'TypeScript',
+            'react-native-maps',
+            'expo-location',
+            'Supabase',
+            'PostgreSQL',
+            'PostGIS',
+            'Row Level Security',
+            'Supabase Edge Functions',
+            'Gemini Vision',
+            'Google Sign-In',
+            'SQLite',
+            'Next.js 16',
+            'Tailwind CSS v4',
+            'PostHog',
+            'GitHub Actions',
+        ],
+        thumbnail: '/projects/thumbnail/basha-bazar.webp',
+        longThumbnail: '/projects/long/basha-bazar-lt.webp',
+        images: [
+            '/projects/images/basha-bazar-1.webp',
+            '/projects/images/basha-bazar-2.webp',
+            '/projects/images/basha-bazar-3.webp',
+            '/projects/images/basha-bazar-4.webp',
+            '/projects/images/basha-bazar-5.webp',
+            '/projects/images/basha-bazar-6.webp',
+        ],
+        slug: 'basha-bazar',
+        liveUrl: 'https://www.bashabazar.com/',
+    },
+    {
+        title: 'Bango Shop',
+        slug: 'bango-shop',
+        techStack: [
+            'React',
+            'Redux',
+            'React i18n',
+            'Tailwind CSS',
+            'Framer Motion',
+            'debouncing',
+            'Api Integration',
+        ],
+        thumbnail: '/projects/thumbnail/epikcart.jpg',
+        longThumbnail: '/projects/long/epikcart.jpg',
+        images: [
+            '/projects/images/epikcart-1.png',
+            '/projects/images/epikcart-2.png',
+            '/projects/images/epikcart-3.png',
+            '/projects/images/epikcart-4.png',
+            '/projects/images/epikcart-5.png',
+        ],
+        liveUrl: 'https://bangoshop.com/',
+        year: 2023,
+        description: `Bango Shop is a feature-rich, scalable e-commerce platform tailored for large businesses. It features dynamic product filtering, multi-language support with RTL, advanced inventory management, order tracking, and refund systems, offering a comprehensive solution for multi-vendor operations.`,
+        role: `As the frontend developer in a team of five, I: <br/>
+        - Built the frontend from scratch using React, Redux, RTK Query, and Tailwind CSS.<br/>
+        - Developed dynamic filtering logic for the product search page with admin-configurable parameters.<br/>
+        - Integrated multi-language support with React i18n, including RTL handling.<br/>
+        - Delivered a responsive, user-friendly interface in collaboration with the UI/UX designer.`,
+    },
+    {
+        title: 'Resume Roaster',
+        slug: 'resume-roaster',
+        techStack: [
+            'GPT-4',
+            'Next.js',
+            'Postgressql',
+            'Prisma',
+            'Tailwind CSS',
+        ],
+        thumbnail: '/projects/thumbnail/resume-roaster.jpg',
+        longThumbnail: '/projects/long/resume-roaster.jpg',
+        images: [
+            '/projects/images/resume-roaster-1.png',
+            '/projects/images/resume-roaster-2.png',
+            '/projects/images/resume-roaster-3.png',
+        ],
+        liveUrl: 'https://resume-roaster.vercel.app/',
+        year: 2023,
+        description:
+            'Resume Roaster is a web application designed to provide tailored resume feedback and professional writing services. Built with Next.js, PostgreSQL, Prisma, and Tailwind CSS, it integrates GPT-4 for AI-powered recommendations. The platform also includes peer-to-peer reviews with a points-based system, fostering a collaborative and engaging experience. Targeting freshers, experienced professionals, and programmers, it helps optimize resumes for job-specific success.',
+        role: `As the sole developer and business owner, I:<br/>
+        - Designed and developed the platform end-to-end using Next.js, PostgreSQL, Prisma, and Tailwind CSS.<br/>
+        - Integrated GPT-4 for AI-driven feedback and insights.<br/>
+        - Implemented complex SQL queries, including one to identify the top two resumes based on user points.`,
+    },
+    {
+        title: 'Real Estate',
+        slug: 'property-pro',
+        techStack: [
+            'React.js',
+            'Redux',
+            'Tailwind CSS',
+            'React i18n',
+            'Framer Motion',
+        ],
+        thumbnail: '/projects/thumbnail/property-pro.jpg',
+        longThumbnail: '/projects/long/property-pro.jpg',
+        images: [
+            '/projects/images/property-pro-1.png',
+            '/projects/images/property-pro-2.png',
+            '/projects/images/property-pro-3.png',
+        ],
+        liveUrl: 'https://demo.propertypro.siphertech.com/',
+        year: 2023,
+        description:
+            'PropertyPro is a real estate management platform offering users a seamless experience to explore, manage, and view property listings. The application emphasizes accessibility and responsive design, ensuring a smooth interface across devices.',
+        role: `As the frontend developer, I:<br/>
+        - Built the frontend using React, Redux, RTK Query, Framer Motion, and Tailwind CSS.<br/>
+        - Integrated dynamic state management for efficient handling of property data.<br/>
+        - Implemented multi-language support with React i18n to cater to diverse audiences.<br/>
+        - Enhanced user interaction with animations and transitions using Framer Motion.`,
+    },
+    {
+        title: 'Consulting Finance',
+        slug: 'crenotive',
+        techStack: ['HTML', 'CSS & SCSS', 'Javascript', 'Bootstrap'],
+        thumbnail: '/projects/thumbnail/consulting-finance.jpg',
+        longThumbnail: '/projects/long/consulting-finance.jpg',
+        images: [
+            '/projects/images/consulting-finance-1.png',
+            '/projects/images/consulting-finance-2.png',
+            '/projects/images/consulting-finance-3.png',
+        ],
+        sourceCode: 'https://github.com/Tajmirul/crenotive',
+        liveUrl: 'https://crenotive.netlify.app/',
+        year: 2023,
+        description:
+            'I developed Crenotive, a portfolio website using Html, SASS, and jQuery to showcase services and expertise. The design focuses on responsive user experience and effective presentation of professional achievements.',
+        role: ``,
+    },
+    {
+        title: 'devLinks',
+        slug: 'devLinks',
+        techStack: ['Next.js', 'Formik', 'Drag & Drop', 'Tailwind CSS'],
+        thumbnail: '/projects/thumbnail/devLinks.jpg',
+        longThumbnail: '/projects/long/devLinks.jpg',
+        images: [
+            '/projects/images/devLinks-1.png',
+            '/projects/images/devLinks-2.png',
+            '/projects/images/devLinks-3.png',
+        ],
+        sourceCode: 'https://github.com/Tajmirul/devsLink',
+        liveUrl: 'https://devlinks-demo.vercel.app/auth/signin',
+        year: 2023,
+        description: `One of the most challenging projects in Frontend Mentor.<br/><br/>
+
+            I developed a LinkSharing App as part of the Frontend Mentor challenge, utilizing React, Redux, and Tailwind CSS to create a responsive and feature-rich platform. The app allows users to share, save, and explore links, with a focus on intuitive design and smooth navigation. Advanced state management ensures efficient data handling for user interactions.`,
+        role: ``,
+    },
+];
+
+export const MY_EXPERIENCE = [
+    {
+        title: 'Frontend Developer Intern',
+        company: 'VAPT Solutions',
+        badge: 'VAPT Solutions',
+        location: 'Remote · Gurugram, India',
+        workMode: 'Remote',
+        city: 'Gurugram, India',
+        duration: '',
+        bullets: [
+            'Developed responsive frontend modules using HTML, CSS and JavaScript, ensuring a consistent user experience.',
+            'Ensured cross-device and cross-browser compatibility across mobile, tablet and desktop viewports.',
+            'Collaborated on modern UI development and frontend feature implementation.',
+            'Optimized client-side assets and refined frontend layouts to improve overall website performance.',
+        ],
+    },
+    {
+        title: 'Freelance Frontend Developer & Web Designer',
+        company: 'Self-Employed',
+        badge: 'Self-Employed',
+        location: 'Remote · Self-Employed',
+        workMode: 'Remote',
+        employmentType: 'Self-Employed',
+        duration: '2024 – Present',
+        bullets: [
+            'Delivered 5+ independent web design and frontend development projects for diverse clients, businesses and individual brands.',
+            'Designed visually engaging, modern website interfaces with a strong focus on UI/UX, visual consistency and responsive design.',
+            'Developed responsive, pixel-perfect frontend experiences using modern web technologies.',
+            'Translated design concepts and UI/UX layouts into functional, polished and production-ready frontend interfaces.',
+            'Implemented smooth animations, interactive components, scroll effects and refined user interactions.',
+            'Created customized digital experiences tailored to individual client requirements, brand identity and business objectives.',
+        ],
+    },
+];
+
+export const MY_EDUCATION = [
+    {
+        institution: 'Galgotias University',
+        degree: 'B.TECH IN COMPUTER SCIENCE AND ENGINEERING',
+        duration: '2022 – 2026',
+        gpa: '8.5 CGPA',
+        scoreLabel: 'GRADUATION SCORE',
+    },
+];

@@ -1,0 +1,81 @@
+import type { Metadata } from 'next';
+import { Anton, Roboto_Flex } from 'next/font/google';
+import { ReactLenis } from 'lenis/react';
+
+import 'lenis/dist/lenis.css';
+import './globals.css';
+import Footer from '@/components/Footer';
+import ScrollProgressIndicator from '@/components/ScrollProgressIndicator';
+import ParticleBackground from '@/components/ParticleBackground';
+import Navbar from '@/components/Navbar';
+import Preloader from '../components/Preloader';
+import StickyEmail from './_components/StickyEmail';
+
+const antonFont = Anton({
+    weight: '400',
+    style: 'normal',
+    subsets: ['latin'],
+    variable: '--font-anton',
+});
+
+const robotoFlex = Roboto_Flex({
+    weight: ['100', '400', '500', '600', '700', '800'],
+    style: 'normal',
+    subsets: ['latin'],
+    variable: '--font-roboto-flex',
+});
+
+export const metadata: Metadata = {
+    title: 'Anurag Chaudhary | Frontend Developer & Web Designer',
+    description:
+        'Portfolio of Anurag Chaudhary, a Frontend Developer and Web Designer specializing in responsive web interfaces, modern UI development, performance optimization and interactive digital experiences.',
+    openGraph: {
+        title: 'Anurag Chaudhary | Frontend Developer & Web Designer',
+        description:
+            'Portfolio of Anurag Chaudhary, a Frontend Developer and Web Designer specializing in responsive web interfaces, modern UI development, performance optimization and interactive digital experiences.',
+        url: 'https://portfolio9anurag.netlify.app/',
+        siteName: 'Anurag Chaudhary Portfolio',
+        type: 'website',
+    },
+};
+
+export default function RootLayout({
+    children,
+}: Readonly<{
+    children: React.ReactNode;
+}>) {
+    return (
+        <html lang="en" suppressHydrationWarning>
+            <body
+                className={`${antonFont.variable} ${robotoFlex.variable} antialiased`}
+                suppressHydrationWarning
+            >
+                <ReactLenis
+                    root
+                    options={{
+                        lerp: 0.1,
+                        duration: 1.4,
+                    }}
+                >
+                    {/* <a
+                        href="https://forms.gle/t73XYJgWD5cJNr6e8"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="px-4 block bg-black text-center z-[1] text-sm py-2 hover:text-primary transition-all"
+                    >
+                        Frontend dev? I&apos;ll help you polish your resume —
+                        completely free.
+                    </a> */}
+                    <Navbar />
+                    <main>{children}</main>
+                    <Footer />
+
+                    <Preloader />
+                    <ScrollProgressIndicator />
+                    <ParticleBackground />
+                    <StickyEmail />
+                </ReactLenis>
+            </body>
+        </html>
+    );
+}

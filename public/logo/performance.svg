@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="perfGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#EF4444"/>
+    </linearGradient>
+  </defs>
+  <!-- Background Badge -->
+  <rect x="24" y="24" width="208" height="208" rx="28" fill="#451A03" fill-opacity="0.3" stroke="url(#perfGrad)" stroke-width="8"/>
+  <!-- Speed Gauge Arc -->
+  <path d="M64 164 A72 72 0 1 1 192 164" fill="none" stroke="#78350F" stroke-width="14" stroke-linecap="round"/>
+  <path d="M64 164 A72 72 0 0 1 180 94" fill="none" stroke="url(#perfGrad)" stroke-width="14" stroke-linecap="round"/>
+  <!-- Lightning Bolt -->
+  <path d="M136 68L96 136h36l-12 52 52-72h-36l12-48z" fill="#FBBF24" stroke="#D97706" stroke-width="4" stroke-linejoin="round"/>
+</svg>

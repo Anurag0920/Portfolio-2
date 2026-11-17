@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="cbGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+  </defs>
+  <!-- Background browser window -->
+  <rect x="44" y="24" width="188" height="152" rx="14" fill="#1E1B4B" stroke="#4338CA" stroke-width="6"/>
+  <circle cx="64" cy="44" r="5" fill="#EF4444"/>
+  <circle cx="80" cy="44" r="5" fill="#F59E0B"/>
+  <circle cx="96" cy="44" r="5" fill="#10B981"/>
+  <!-- Foreground browser window with globe -->
+  <rect x="24" y="80" width="188" height="152" rx="14" fill="#0F172A" stroke="url(#cbGrad)" stroke-width="8"/>
+  <path d="M24 116h188" stroke="#334155" stroke-width="4"/>
+  <circle cx="46" cy="98" r="5" fill="#EF4444"/>
+  <circle cx="62" cy="98" r="5" fill="#F59E0B"/>
+  <circle cx="78" cy="98" r="5" fill="#10B981"/>
+  <!-- Globe inside browser -->
+  <circle cx="118" cy="172" r="38" fill="none" stroke="#6366F1" stroke-width="6"/>
+  <ellipse cx="118" cy="172" rx="18" ry="38" fill="none" stroke="#818CF8" stroke-width="5"/>
+  <path d="M82 172h72M92 152h52M92 192h52" stroke="#A5B4FC" stroke-width="4" stroke-linecap="round"/>
+</svg>
