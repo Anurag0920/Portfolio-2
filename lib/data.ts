@@ -217,56 +217,57 @@ export const PROJECTS: IProject[] = [
         ],
     },
     {
-        title: 'Electro EV',
-        slug: 'electro-ev',
-        liveUrl: 'https://electroev.co.uk/',
-        year: 2025,
+        title: 'RagVerse',
+        slug: 'ragverse',
+        liveUrl: 'https://ragverse.netlify.app/',
+        sourceCode: 'https://github.com/Anurag0920/RagVerse.git',
+        year: 2026,
         description: `
-      A complete agency portfolio platform built for Electro EV to showcase their services, blog content, and product offerings. <br/> <br/>
+      A privacy-first, 100% client-side web application and creative utility suite engineered with React 19, TypeScript, Vite, and Tailwind CSS. All core operations—video clipping, canvas photo editing, PDF document compilation, file conversions, and utilities—run entirely in the browser with zero server uploads. <br/> <br/>
       
       Key Features:<br/>
       <ul>
-        <li>🛠️ Service Display System: Interactive service showcase with synchronized sliders</li>
-        <li>✍️ Blog Management: SEO-friendly blog with categorization and search</li>
-        <li>🛒 Product Catalog: Organized product display with filtering capabilities</li>
-        <li>📱 Fully Responsive: Optimized for all device sizes</li>
-        <li>⚡ Fast Performance: Optimized Next.js frontend with ISR (Incremental Static Regeneration)</li>
+        <li>🎬 Video Studio & Trimmer: Interactive timeline scrubbing, precision start/end trimming, aspect ratio framing (16:9, 9:16, 1:1), real-time CSS/Canvas filters, snapshot capture, and local WebM rendering</li>
+        <li>🖼️ Photo Studio & Graphic Editor: Canvas-accelerated graphic manipulation, crop, rotation, flip, fine color sliders (brightness, contrast, saturation, hue, blur), visual presets, custom typography/watermarks, and export to PNG, JPEG, or WebP</li>
+        <li>📄 PDF Power Tools: Merge, split page ranges, rotate orientations, stamp watermarks, and bundle images into formatted PDF documents powered by pdf-lib</li>
+        <li>📝 Document Converter: Bi-directional Markdown ↔ HTML translation, Word (.docx) text and structure extraction via mammoth, and direct text-to-PDF compilation with live side-by-side preview</li>
+        <li>🧰 Quick Utilities: Customizable QR code generator, JSON validator/formatter, Base64 encoder/decoder, and cryptographic Web Crypto hash/checksum generator</li>
+        <li>🔒 Client-Side Privacy: Complete data security where files and personal content never leave the user's local machine</li>
       </ul><br/>
       
       Technical Highlights:
       <ul>
-        <li>Implemented complex slider synchronization logic using Swiper.js</li>
-        <li>Customized Payload CMS admin panel for intuitive content management</li>
-        <li>Developed reusable UI components with shadcn for design consistency</li>
-        <li>Configured efficient data fetching strategies in Next.js</li>
+        <li>Architected with React 19, TypeScript, and modern Tailwind CSS for a responsive, accessible interface</li>
+        <li>Implemented dynamic code-splitting and lazy-loading with React.lazy and Suspense for fast initial bundle delivery</li>
+        <li>Engineered client-side in-memory document parsing and media manipulation using Canvas API and pdf-lib</li>
       </ul>
       `,
         role: `
-      Full-Stack Developer <br/>
-      Owned the entire development lifecycle:
+      Frontend Developer & UI/UX Designer <br/>
+      Designed and developed the entire application:
       <ul>
-        <li>✅ Backend: Configured Payload CMS with custom collections for services, blogs, and products</li>
-        <li>🎨 Frontend: Built all UI components using Tailwind CSS and shadcn</li>
-        <li>🔄 State Management: Implemented client-side data fetching and caching</li>
-        <li>🖥️ CMS Customization: Created admin interfaces for content editors</li>
-        <li>🚀 Deployment: Set up CI/CD pipeline for Vercel hosting</li>
-        <li>🧩 Third-Party Integration: Added Swiper.js for interactive sliders</li>
+        <li>🎨 UI/UX & Layout Design: Crafted a clean, modern aesthetic with dedicated tool workspaces and responsive navigation</li>
+        <li>⚡ Frontend Architecture: Built the complete single-page application using React 19, TypeScript, and Vite</li>
+        <li>🛠️ Client-Side Media Pipelines: Implemented canvas-based photo filters, video timeline trimming, and PDF manipulation</li>
+        <li>🚀 Performance & Deployment: Optimized bundle chunks, configured automated Vite builds, and deployed to Netlify</li>
       </ul>
       `,
         techStack: [
-            'Next.js',
-            'Payload CMS',
+            'React 19',
+            'TypeScript',
             'Tailwind CSS',
-            'shadcn',
-            'Swiper.js',
-            'React Hook Form',
-            'Vercel',
+            'Vite',
+            'pdf-lib',
+            'Canvas API',
+            'Lucide React',
+            'Netlify',
         ],
-        thumbnail: '/projects/thumbnail/mti-electronics.webp',
-        longThumbnail: '/projects/long/mti-electronics.webp',
+        thumbnail: '/projects/thumbnail/ragverse.png',
+        longThumbnail: '/projects/long/ragverse.png',
         images: [
-            '/projects/images/mti-electronics-1.webp',
-            '/projects/images/mti-electronics-2.webp',
+            '/projects/images/ragverse-1.png',
+            '/projects/images/ragverse-2.png',
+            '/projects/images/ragverse-3.png',
         ],
     },
     {
