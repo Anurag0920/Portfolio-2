@@ -19,6 +19,8 @@ This portfolio is built to demonstrate modern web craftsmanship, featuring butte
 
 ---
 
+🔗 **Live Demo**: [portfolio-2nd-version.netlify.app](https://portfolio-2nd-version.netlify.app/)
+
 ## ✨ Key Highlights
 
 - **Modern Editorial UI/UX:** Clean aesthetic, refined typography, and purposeful visual hierarchy designed to provide an intuitive user journey.
