@@ -39,10 +39,16 @@ The portfolio is structured into focused, curated sections:
 | :--- | :--- |
 | **01 / Creative Foundation** | Design philosophy, frontend background, and core focus on user experience. |
 | **02 / Tech Stack & Methodology** | Comprehensive toolkit across Frontend, Web Technologies, UI/UX Design, and Dev Tools. |
-| **03 / Portfolio Showcase** | Highlighted production and creative projects with live previews and technical breakdowns. |
+| **03 / Portfolio Showcase** | Highlighted projects (including Maison Dorée, RagVerse, and FairTyper) with live previews, source links, and technical breakdowns. |
 | **04 / Career Chronology** | Professional journey: Frontend Developer Intern at VAPT Solutions & Freelance Frontend Developer & Web Designer. |
 | **05 / Methodological Architecture** | End-to-end development lifecycle from ideation and wireframing to code and deployment. |
 | **06 / Collaboration Gateway** | Direct inquiry form, email connection, and social networks for opportunities and freelance projects. |
+
+### Featured Projects (Top Highlights)
+
+- **01. Maison Dorée — Artisan Café:** Editorial web application with a dynamic seasonal atmosphere engine, Three.js hero states, and automated baking timetable (`React 19`, `TypeScript`, `Tailwind CSS v4`, `Three.js`, `Motion`).
+- **02. RagVerse:** Privacy-first, 100% client-side creative & document utility suite covering video trimming, canvas photo editing, PDF tools, document conversion, and quick utilities (`React 19`, `TypeScript`, `Tailwind CSS`, `Vite`, `pdf-lib`).
+- **03. FairTyper:** Offline-capable bilingual (English & Hindi Devanagari) typing speed studio featuring a Forest & Ivory Neumorphic UI, `Intl.Segmenter` Unicode segmentation, Canvas 2D analytics, Web Audio switch acoustics, and PWA offline support (`Vanilla JS`, `CSS3`, `Web Audio API`, `IndexedDB`, `Service Worker`).
 
 ---
 

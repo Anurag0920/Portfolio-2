@@ -271,68 +271,56 @@ export const PROJECTS: IProject[] = [
         ],
     },
     {
-        title: 'Basha Bazar',
+        title: 'FairTyper',
+        slug: 'fairtyper',
+        sourceCode: 'https://github.com/Anurag0920/FairTyper.git',
         year: 2026,
-        description: `<p>Most to-lets in Bangladesh are a paper sign on a gate, never a listing. You find them by walking. Basha Bazar records that walk, pins every to-let you pass, and turns those pins into a map the city builds together.</p>
-
-<p>Solo build. App, backend, landing site, release pipeline.</p>
-
-<h3>Features</h3>
-<ul>
-  <li>Records your walking trail in the background, screen off.</li>
-  <li>Pin a to-let with photos, rent, rooms, washrooms, floor, contact and notes.</li>
-  <li>AI reads the phone number off a photo of the sign.</li>
-  <li>Tap the number to call the landlord.</li>
-  <li>One place, many contributors. Everyone adds their own block.</li>
-  <li>Browse nearby to-lets in a photo grid, filtered by rent and rooms.</li>
-  <li>Works offline. Pins sync when the network returns.</li>
-  <li>Report bad listings. Two reports hide a place.</li>
-</ul>
-
-<h3>Technical</h3>
-<ul>
-  <li>React Native and Expo 57, dev build, TypeScript.</li>
-  <li>Background GPS via expo-location and an Android foreground service.</li>
-  <li>Supabase with Postgres, PostGIS viewport queries and row level security.</li>
-  <li>Google sign-in behind a login wall, native ID token into a Supabase session.</li>
-  <li>Gemini vision in an Edge Function, so no API key ships in the binary.</li>
-  <li>Offline outbox in SQLite with idempotent upserts, so retries never duplicate.</li>
-  <li>PostHog analytics and session replay, masked so no rent, contact or location leaks.</li>
-  <li>Tag-driven CI builds a signed AAB straight to the Play internal track.</li>
-  <li>Landing site in Next.js 16 and Tailwind v4, Bangla-first with English at /en.</li>
-</ul>`,
-        role: 'Solo developer — product, design, mobile app, backend, landing site, release pipeline and growth',
+        description: `
+      An offline-capable bilingual (English and Hindi Devanagari) typing speed studio built with Vanilla JavaScript ES modules, CSS3, IndexedDB, LocalStorage, and the Web Audio API. Styled with a permanent Forest &amp; Ivory dark Neumorphic visual system, all typing metrics, acoustic synthesis, custom passage curation, and analytics run locally in the browser with zero backend servers or external runtime dependencies. <br/> <br/>
+      
+      Key Features:<br/>
+      <ul>
+        <li>🌐 Bilingual Typing Engine: English and Hindi Devanagari input with Unicode grapheme segmentation (<code>Intl.Segmenter</code>) handling matras, virama conjuncts, and IME composition</li>
+        <li>⏱️ Multi-Mode Practice &amp; Custom Studio: Time, Words, Quote, Code, Zen, and Weak Keys drills alongside an IndexedDB Custom Text Studio supporting UTF-8 <code>.txt</code> import/export</li>
+        <li>📊 Honest Analytics &amp; Rhythm Diagnostics: Net/Raw WPM, Hindi APM &amp; GPM, Canvas 2D WPM timeline chart, inter-key latency metrics, daily goal streaks, and 38 local achievements</li>
+        <li>🔊 Tactile &amp; Musical Audio: Procedural mechanical switch acoustics and seamless background music tracks synthesized via the Web Audio API</li>
+        <li>⌨️ Power Tools &amp; Offline PWA: Keyboard-first Command Palette (<code>Ctrl+K</code>), interactive Virtual Keyboard, and Service Worker (<code>sw.js</code>) offline shell caching</li>
+      </ul><br/>
+      
+      Technical Highlights:
+      <ul>
+        <li>Architected with zero-dependency Vanilla JavaScript ES modules and modular CSS3 custom properties with no build step required</li>
+        <li>Engineered client-side persistence using IndexedDB (<code>fairtyper_db</code> v2) and LocalStorage with HTML escaping and prototype-pollution sanitization</li>
+        <li>Verified across 17 automated Node.js test suites (576 assertions) covering calculations, Hindi Unicode input, analytics, and security headers</li>
+      </ul>
+      `,
+        role: `
+      Frontend Developer &amp; UI/UX Designer <br/>
+      Designed and developed the entire application:
+      <ul>
+        <li>🎨 Visual System &amp; UI/UX: Crafted the Forest &amp; Ivory dark Neumorphic palette, recessed typing surface, and accessible ARIA modal workflows</li>
+        <li>⚡ Bilingual Engine &amp; Metrics: Built Unicode grapheme tracking, pause-aware timing, and separate English WPM &amp; Hindi APM/GPM analytics</li>
+        <li>🔊 Audio &amp; Interactive Tools: Implemented Web Audio mechanical switch synthesis, Canvas 2D charts, Virtual Keyboard, and Command Palette</li>
+        <li>📦 Offline PWA &amp; Testing: Configured Service Worker caching, Netlify security headers, and automated Node.js verification suites</li>
+      </ul>
+      `,
         techStack: [
-            'React Native',
-            'Expo 57',
-            'TypeScript',
-            'react-native-maps',
-            'expo-location',
-            'Supabase',
-            'PostgreSQL',
-            'PostGIS',
-            'Row Level Security',
-            'Supabase Edge Functions',
-            'Gemini Vision',
-            'Google Sign-In',
-            'SQLite',
-            'Next.js 16',
-            'Tailwind CSS v4',
-            'PostHog',
-            'GitHub Actions',
+            'Vanilla JS',
+            'CSS3',
+            'Web Audio API',
+            'IndexedDB',
+            'Canvas 2D',
+            'Service Worker',
+            'HTML5',
+            'Node.js',
         ],
-        thumbnail: '/projects/thumbnail/basha-bazar.webp',
-        longThumbnail: '/projects/long/basha-bazar-lt.webp',
+        thumbnail: '/projects/thumbnail/fairtyper.png',
+        longThumbnail: '/projects/long/fairtyper.png',
         images: [
-            '/projects/images/basha-bazar-1.webp',
-            '/projects/images/basha-bazar-2.webp',
-            '/projects/images/basha-bazar-3.webp',
-            '/projects/images/basha-bazar-4.webp',
-            '/projects/images/basha-bazar-5.webp',
-            '/projects/images/basha-bazar-6.webp',
+            '/projects/images/fairtyper-1.png',
+            '/projects/images/fairtyper-2.png',
+            '/projects/images/fairtyper-3.png',
         ],
-        slug: 'basha-bazar',
-        liveUrl: 'https://www.bashabazar.com/',
     },
     {
         title: 'Bango Shop',
